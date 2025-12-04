@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agri-Man: La Récolte</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>AGRI<span class="highlight">-MAN</span></h1>
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="label">SCORE</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">VIES</span>
+                    <span class="value" id="lives">3</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">NIVEAU</span>
+                    <span class="value" id="level-display">1</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="760" height="520"></canvas>
+            <div id="overlay" class="overlay">
+                <h2 id="overlay-title">PRÊT ?</h2>
+                <p id="overlay-message">Appuie sur ESPACE pour démarrer</p>
+                <button id="restart-btn" class="hidden">Rejouer</button>
+            </div>
+        </div>
+
+        <div class="controls-hint">
+            <p>Utilisez les flèches ⬅️ ⬆️ ⬇️ ➡️ pour conduire le tracteur</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
