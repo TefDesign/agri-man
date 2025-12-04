@@ -112,6 +112,7 @@ canvas {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    text-align: center;
     z-index: 10;
     transition: opacity 0.3s ease;
 }
@@ -161,4 +162,10 @@ button:hover {
     color: #555;
     font-size: 0.9rem;
     margin-top: 10px;
+}
+
+@keyframes pulse {
+    0% { opacity: 0.6; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.05); }
+    100% { opacity: 0.6; transform: scale(0.95); }
 }

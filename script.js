@@ -281,7 +281,7 @@ function startLevel() {
     }
     
     overlayTitle.textContent = `NIVEAU ${level}`;
-    overlayMessage.textContent = "Prêt ?";
+    overlayMessage.innerHTML = "Prêt ?<br><br><span style='font-size: 1.5em; font-weight: bold; color: #4ade80; animation: pulse 1.5s infinite'>APPUIE SUR ESPACE</span>";
     overlay.classList.remove('hidden');
     restartBtn.classList.add('hidden');
     gameRunning = false;

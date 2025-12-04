@@ -17,7 +17,7 @@ Ce projet a été conçu avec une philosophie **"Vibecoding"** :
 ## 🕹️ Comment Jouer
 
 1.  Ouvrez le fichier `index.html` dans votre navigateur préféré.
-2.  Appuyez sur **ESPACE** pour lancer le moteur.
+2.  **Appuyez sur la BARRE D'ESPACE** pour démarrer la partie ! 🚀
 3.  Pilotez le tracteur :
     - ⬆️ **Haut**
     - ⬇️ **Bas**
